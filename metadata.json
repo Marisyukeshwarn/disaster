@@ -1,0 +1,5 @@
+{
+  "name": "RescueLink: Disaster Coordination Platform",
+  "description": "A real-time emergency coordination platform for admins to manage danger zones, users to receive alerts, and volunteers to assist in disaster response.",
+  "requestFramePermissions": ["geolocation"]
+}
